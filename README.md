@@ -28,6 +28,7 @@ A fully responsive landing page that adapts to various screen sizes, featuring:
 
 The page loads quickly, is accessible, and provides an engaging user experience. To view, open `index.html` in any modern web browser.
 
+Video : https://youtu.be/235kIap0R1E
 ## Next Steps
 - Upload the project to a GitHub repository named `synent-task1-responsive-landing-page-snehadodiya`
 - Record a demo video (3-10 minutes) showcasing the responsiveness and features
